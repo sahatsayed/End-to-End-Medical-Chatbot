@@ -1,10 +1,11 @@
-langchain==0.2.1
-langchain-huggingface
-flask
+Flask==2.3.3
 python-dotenv
+langchain
 pinecone-client
-langchain_pinecone
 langchain_community
-langchain_groq
 sentence-transformers
+groq
+transformers
+torch
+langchain_groq
 -e .
