@@ -1,11 +1,13 @@
-Flask==2.3.3
+langchain
+langchain_huggingface
+flask
 python-dotenv
-langchain==0.1.0
-pinecone-client
+pinecone
+tqdm
 groq
-transformers
-torch
-langsmith==0.0.77
-langchain-community==0.0.38
+langchain_core
+langchain_pinecone
+langchain_community
 langchain_groq
+sentence-transformers
 -e .
