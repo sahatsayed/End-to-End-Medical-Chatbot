@@ -1,0 +1,10 @@
+langchain==0.2.1
+langchain-huggingface
+flask
+python-dotenv
+pinecone-client
+langchain_pinecone
+langchain_community
+langchain_groq
+sentence-transformers
+-e .

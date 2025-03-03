@@ -1,0 +1,217 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --primary-50: #f0f9ff;
+  --primary-100: #e0f2fe;
+  --primary-200: #bae6fd;
+  --primary-300: #7dd3fc;
+  --primary-400: #38bdf8;
+  --primary-500: #0ea5e9;
+  --primary-600: #0284c7;
+  --primary-700: #0369a1;
+  --secondary-50: #f0fdfa;
+  --secondary-100: #ccfbf1;
+  --secondary-500: #14b8a6;
+  --secondary-600: #0d9488;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-500);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-600);
+}
+
+/* Message animations */
+.message-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+.message-out {
+  animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes typing {
+  0% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}
+
+.gradient-text {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(to right, var(--primary-500), var(--secondary-500));
+}
+
+.typing-indicator span {
+  animation: typing 1.5s infinite;
+  animation-delay: calc(var(--delay) * 0.3s);
+}
+
+/* Dark mode styles */
+.dark {
+  color-scheme: dark;
+}
+
+body.dark{
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+body.dark .bg-white {
+  background-color: #2d2d2d;
+}
+
+body.dark .text-gray-800 {
+  color: #e5e5e5;
+}
+
+body.dark .border-gray-200 {
+  border-color: #404040;
+}
+
+/* Message bubbles */
+.message-bubble {
+  max-width: 80%;
+  padding: 12px 16px;
+  border-radius: 16px;
+  margin-bottom: 8px;
+  position: relative;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.user-message {
+  background: linear-gradient(to right, var(--primary-500), var(--secondary-500));
+  color: white;
+  margin-left: auto;
+  border-top-right-radius: 4px;
+}
+
+.bot-message {
+  background-color: white;
+  color: #1a1a1a;
+  margin-right: auto;
+  border-top-left-radius: 4px;
+}
+
+body.dark .bot-message {
+  background-color: #2d2d2d;
+  color: #e5e5e5;
+}
+
+/* Welcome section */
+.welcome-section {
+  background: linear-gradient(to right, rgba(14, 165, 233, 0.1), rgba(20, 184, 166, 0.1));
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+body.dark .welcome-section {
+  background: linear-gradient(to right, rgba(14, 165, 233, 0.05), rgba(20, 184, 166, 0.05));
+}
+
+/* Suggestion buttons */
+.suggestion-btn {
+  background-color: white;
+  color: var(--primary-600);
+  border: 1px solid var(--primary-200);
+  border-radius: 9999px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.suggestion-btn:hover {
+  background-color: var(--primary-50);
+}
+
+body.dark .suggestion-btn {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: var(--primary-400);
+}
+
+.dark .suggestion-btn:hover {
+  background-color: #404040;
+}
+/*hhhh
+/* Ripple Effect Styling */
+#send {
+  position: relative; /* Required for ripple effect */
+  overflow: hidden;  /* Prevents ripple from going outside */
+}
+
+#send::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: rgba(255, 255, 255, 0.3);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  border-radius: 50%;
+  transition: transform 0.6s ease-out, opacity 0.6s ease-out;
+  opacity: 0;
+}
+
+#send:active::before {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+  transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+}
