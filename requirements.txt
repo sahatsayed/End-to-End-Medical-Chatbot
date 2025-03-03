@@ -1,3 +1,4 @@
+langchain-huggingface
 langchain
 langchain_huggingface
 flask
