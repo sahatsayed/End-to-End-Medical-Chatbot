@@ -5,5 +5,7 @@ pinecone-client
 groq
 transformers
 torch
+langsmith==0.0.77
+langchain-community==0.0.38
 langchain_groq
 -e .
