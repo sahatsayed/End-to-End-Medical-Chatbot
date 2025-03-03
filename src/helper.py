@@ -2,7 +2,7 @@ import pickle
 from langchain.document_loaders import PyPDFLoader, DirectoryLoader
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 #from langchain_huggingface import HuggingFaceEmbeddings
-from langchain_huggingface import HuggingFaceEmbeddings
+from langchain.embeddings import HuggingFaceEmbeddings
 
 # Data Extraction from PDF
 # Function to extract data and store it permanently
